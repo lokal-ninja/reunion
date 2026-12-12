@@ -7,7 +7,6 @@ city: Sainte-Suzanne
 street: Rue Raymond Vergès
 housenumber: "14"
 phone: ""
-opening_hours: Mo 15:00-20:00; Tu-Th 11:00-20:00; Fr 11:00-21:00; Sa 09:15-21:00;
-    Su 09:00-13:00; 2026 Dec 20 09:00-13:00; 2026 Dec 25 09:30-13:30; 2027 Jan 01
-    09:00-13:30
+opening_hours: Mo 11:00-20:00; Tu-Th 09:15-20:00; Fr-Sa 09:15-21:00; Su 09:00-13:00;
+    2026 Dec 20 09:00-13:00; 2026 Dec 25 09:30-13:30; 2027 Jan 01 09:00-13:30
 website: ""
